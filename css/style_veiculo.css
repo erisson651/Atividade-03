@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500&family=Roboto+Mono:wght@500&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #1a1d24;
+    color: #e8e6e1;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 40px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #ff9f1c;
+    border-bottom: 3px solid #ff9f1c;
+    padding-bottom: 8px;
+    margin-bottom: 32px;
+}
+
+#formulario {
+    background: #242832;
+    border-radius: 10px;
+    padding: 28px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+}
+
+#geral {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+label {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #9499a6;
+    margin-bottom: -8px;
+}
+
+input, select {
+    background: #1a1d24;
+    border: 1px solid #3a3f4b;
+    border-radius: 6px;
+    color: #e8e6e1;
+    font-family: 'Roboto Mono', monospace;
+    font-size: 15px;
+    padding: 10px 12px;
+    width: 100%;
+    transition: border-color 0.2s;
+}
+
+input::placeholder {
+    color: #5a5f6b;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #ff9f1c;
+}
+
+input:invalid {
+    border-color: #e5484d;
+}
+
+button {
+    background: #ff9f1c;
+    border: none;
+    border-radius: 6px;
+    color: #1a1d24;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 14px;
+    padding: 12px;
+    width: 100%;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background: #ffb84d;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* ficha de resultado, estilo painel */
+#resultado ul {
+    background: #242832;
+    border: 1px dashed #ff9f1c;
+    border-radius: 10px;
+    list-style: none;
+    padding: 24px;
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+#resultado li {
+    font-family: 'Roboto Mono', monospace;
+    font-size: 14px;
+    padding: 8px 0;
+    border-bottom: 1px solid #3a3f4b;
+    display: flex;
+    justify-content: space-between;
+}
+
+#resultado li:last-child {
+    border-bottom: none;
+    color: #ff9f1c;
+    font-weight: 500;
+}
+
+@media (max-width: 480px) {
+    #formulario, #resultado ul {
+        max-width: 100%;
+    }
+}

@@ -1,37 +1,46 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-  <meta charset="UTF-8">
-  <title>Média de Três Números</title>
+    <meta charset="UTF-8">
+    <title>Média de Três Números</title>
 </head>
 <body>
-  <h1>Calculadora de Média</h1>
+    
+    <h1>CADASTRO DE VEICULO</h1>
 
+    <div id="formulario">
+        <div id="geral">
 
-  <div id="geral">
+            <label for="modelo">Modelo</label>
+            <input type="text" name="modelo" id="modelo">
 
-<label for="modelo">Modelo</label>
-<input type="text" name="modelo" id="modelo">
+            <label for="placa">Placa</label>
+            <input type="text" name="placa" id="placa">
 
-<label for="placa">Placa</label>
-<input type="text" name="placa" id="placa">
+            <label for="ano">Ano de fabricação</label>
+            <input type="number" id="ano" min="1990" max="2026">
 
-<label for="ano">Ano de fabricação</label>
-<input type="number" id="ano" min="1990" max="2026">
+            <label for="valor">Valor de mercado do veículo</label>
+            <input type="text" id="valor" placeholder="R$ 0,00" required>
 
-<label for="valor">Valor de mercado do veículo</label>
-<input type="text" id="valor"> 
+            <label for="combustivel">Tipo combustível</label>
+            <select id="combustivel">
+                <option value="">Selecione</option>
+                <option value="Gasolina">Gasolina</option>
+                <option value="Biodiesel">Bioconbustivel</option>
+                <option value="Diesel">Diesel</option>
+                <option value="Elétrico">Elétrico</option>
+                <option value="híbrido">híbrido</option>
+            </select>
 
-<label for="combustível">Tipo combustível</label>
-<input type="text" id="combustivel">
+        </div>
 
-  </div>
+        <button onclick="mostrarDados()">Cadastrar veículo</button>
+    </div>
 
-  <button onclick="mostrarDados()">Cadastrar veículo</button>
-<p id="resultado"></p>
-
-
-
-  <script src="js/script_veiculo.js"></script>
+    <div id="resultado"></div>
+<link rel="stylesheet" href="css/style_veiculo.css">
+    <script src="js/script_veiculo.js"></script>
+    <script src="js/script_calculo.js"></script>
 </body>
 </html>
